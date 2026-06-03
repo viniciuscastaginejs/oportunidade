@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Casa Alto Padrão — Ingleses do Rio Vermelho | MG Prime</title>
+<meta name="description" content="Casa de alto padrão mobiliada à venda em condomínio fechado. 4 suítes, 391m², Ingleses do Rio Vermelho, Florianópolis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8D5A3;
+    --gold-dark: #A07830;
+    --white: #FAFAF8;
+    --off-white: #F5F3EE;
+    --cream: #EDE8DF;
+    --dark: #1A1A18;
+    --gray: #6B6860;
+    --gray-light: #B0ACA5;
+    --border: rgba(201,168,76,0.25);
+    --shadow-gold: 0 4px 40px rgba(201,168,76,0.15);
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img { max-width: 100%; display: block; }
+
+  /* ── HEADER ── */
+  header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 16px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(250,250,248,0.88);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border);
+    transition: padding 0.3s;
+  }
+
+  header.scrolled { padding: 10px 32px; }
+
+  .header-logo {
+    height: 44px;
+    object-fit: contain;
+  }
+
+  .header-cta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--gold);
+    color: #fff;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 2px;
+    transition: background 0.25s, transform 0.2s;
+    white-space: nowrap;
+  }
+
+  .header-cta:hover { background: var(--gold-dark); transform: translateY(-1px); }
+  .header-cta i { font-size: 0.85rem; }
+
+  /* ── HERO ── */
+  .hero {
+    position: relative;
+    height: 100svh;
+    min-height: 600px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .hero-slides {
+    position: absolute;
+    inset: 0;
+  }
+
+  .hero-slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1.2s ease;
+  }
+
+  .hero-slide.active { opacity: 1; }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to top,
+      rgba(20,18,14,0.85) 0%,
+      rgba(20,18,14,0.3) 50%,
+      rgba(20,18,14,0.1) 100%
+    );
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 40px 60px;
+    max-width: 900px;
+    animation: fadeUp 1.2s ease both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    margin-bottom: 20px;
+    backdrop-filter: blur(6px);
+  }
+
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 7vw, 5.5rem);
+    font-weight: 300;
+    color: #fff;
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-sub {
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 0.1em;
+    margin-bottom: 36px;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+
+  .hero-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .hero-stat-val {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: var(--gold-light);
+    line-height: 1;
+  }
+
+  .hero-stat-label {
+    font-size: 0.65rem;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+  }
+
+  .hero-divider {
+    width: 1px;
+    height: 40px;
+    background: rgba(201,168,76,0.4);
+    align-self: center;
+  }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 28px;
+    right: 40px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: rgba(255,255,255,0.5);
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    animation: bounce 2s infinite;
+  }
+
+  .hero-scroll i { font-size: 0.9rem; }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(6px); }
+  }
+
+  /* ── DIVIDER LINE ── */
+  .gold-line {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+    opacity: 0.4;
+  }
+
+  /* ── SECTION HEADER ── */
+  .section-header {
+    text-align: center;
+    margin-bottom: 52px;
+  }
+
+  .section-tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 400;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 300;
+    color: var(--dark);
+    line-height: 1.2;
+  }
+
+  .section-title em { font-style: italic; color: var(--gold-dark); }
+
+  .section-desc {
+    margin-top: 14px;
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: var(--gray);
+    line-height: 1.8;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* ── HIGHLIGHTS ── */
+  .highlights {
+    padding: 80px 40px;
+    background: var(--white);
+  }
+
+  .highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 2px;
+    max-width: 1000px;
+    margin: 0 auto;
+    border: 1px solid var(--border);
+  }
+
+  .highlight-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 32px 20px;
+    background: var(--white);
+    border-right: 1px solid var(--border);
+    transition: background 0.3s;
+  }
+
+  .highlight-card:last-child { border-right: none; }
+  .highlight-card:hover { background: var(--off-white); }
+
+  .highlight-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+  }
+
+  .highlight-val {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--dark);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .highlight-label {
+    font-size: 0.65rem;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gray);
+  }
+
+  /* ── GALLERY ── */
+  .gallery-section {
+    padding: 80px 0;
+    background: var(--off-white);
+  }
+
+  .gallery-section .section-header { padding: 0 40px; }
+
+  .gallery-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 360px 240px;
+    gap: 4px;
+    max-width: 100%;
+    margin-bottom: 4px;
+  }
+
+  .gallery-main .gimg:first-child {
+    grid-row: span 2;
+  }
+
+  .gallery-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+  }
+
+  .gimg {
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .gimg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+  }
+
+  .gimg:hover img { transform: scale(1.04); }
+
+  .gimg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(201,168,76,0);
+    transition: background 0.3s;
+  }
+
+  .gimg:hover::after { background: rgba(201,168,76,0.08); }
+
+  .gallery-strip .gimg { height: 200px; }
+
+  .gallery-more-btn {
+    display: block;
+    text-align: center;
+    margin: 36px auto 0;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold-dark);
+    font-family: 'Jost', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 12px 36px;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: fit-content;
+  }
+
+  .gallery-more-btn:hover {
+    background: var(--gold);
+    color: #fff;
+  }
+
+  /* ── DRONE VIDEO ── */
+  .drone-section {
+    position: relative;
+    padding: 80px 40px;
+    background: var(--dark);
+    overflow: hidden;
+  }
+
+  .drone-bg-pattern {
+    position: absolute;
+    inset: 0;
+    background-image: repeating-linear-gradient(
+      45deg,
+      rgba(201,168,76,0.03) 0px,
+      rgba(201,168,76,0.03) 1px,
+      transparent 1px,
+      transparent 40px
+    );
+  }
+
+  .drone-section .section-tag { color: var(--gold-light); }
+  .drone-section .section-title { color: #fff; }
+  .drone-section .section-desc { color: rgba(255,255,255,0.5); }
+
+  .drone-video-wrap {
+    max-width: 900px;
+    margin: 0 auto;
+    border: 1px solid rgba(201,168,76,0.3);
+    position: relative;
+    background: #0a0a08;
+  }
+
+  .drone-placeholder {
+    aspect-ratio: 16/9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    color: rgba(255,255,255,0.3);
+    background: radial-gradient(ellipse at center, rgba(201,168,76,0.08) 0%, transparent 70%);
+  }
+
+  .drone-placeholder i {
+    font-size: 3rem;
+    color: var(--gold);
+    opacity: 0.7;
+  }
+
+  .drone-placeholder p {
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  /* VIDEO REAL: descomente e substitua o placeholder quando tiver o link */
+  /*
+  .drone-video-wrap video,
+  .drone-video-wrap iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border: none;
+    display: block;
+  }
+  */
+
+  /* ── PLANTA / AMBIENTES ── */
+  .ambientes {
+    padding: 80px 40px;
+    background: var(--white);
+  }
+
+  .ambientes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    max-width: 900px;
+    margin: 0 auto;
+    border: 1px solid var(--border);
+  }
+
+  .ambiente-block {
+    padding: 36px 32px;
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .ambiente-block:nth-child(even) { border-right: none; }
+  .ambiente-block:nth-last-child(-n+2) { border-bottom: none; }
+
+  .ambiente-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--gold-dark);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .ambiente-title i { font-size: 0.85rem; color: var(--gold); }
+
+  .ambiente-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .ambiente-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.83rem;
+    font-weight: 300;
+    color: var(--gray);
+    line-height: 1.4;
+  }
+
+  .ambiente-list li::before {
+    content: '';
+    width: 4px;
+    height: 4px;
+    background: var(--gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* ── INFRAESTRUTURA ── */
+  .infra {
+    padding: 80px 40px;
+    background: var(--off-white);
+  }
+
+  .infra-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .infra-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 18px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+
+  .infra-item:hover {
+    border-color: var(--gold);
+    box-shadow: var(--shadow-gold);
+  }
+
+  .infra-item i {
+    color: var(--gold);
+    font-size: 1rem;
+    width: 20px;
+    flex-shrink: 0;
+  }
+
+  .infra-item span {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: var(--gray);
+    line-height: 1.3;
+  }
+
+  /* ── DIFERENCIAIS TÉCNICOS ── */
+  .diferenciais {
+    padding: 80px 40px;
+    background: var(--cream);
+  }
+
+  .diferenciais-list {
+    max-width: 800px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .diferencial-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .diferencial-icon {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-size: 0.9rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .diferencial-text strong {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--dark);
+    margin-bottom: 4px;
+  }
+
+  .diferencial-text p {
+    font-size: 0.78rem;
+    font-weight: 300;
+    color: var(--gray);
+    line-height: 1.6;
+  }
+
+  /* ── GALERIA COMPLETA (LIGHTBOX) ── */
+  .full-gallery {
+    padding: 60px 40px;
+    background: var(--dark);
+    display: none;
+  }
+
+  .full-gallery.open { display: block; }
+
+  .full-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 4px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .full-gallery-grid .gimg { height: 220px; }
+
+  /* LIGHTBOX */
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    background: rgba(10,10,8,0.96);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .lightbox.open { display: flex; }
+
+  .lightbox img {
+    max-width: 92vw;
+    max-height: 82vh;
+    object-fit: contain;
+    border: 1px solid rgba(201,168,76,0.2);
+  }
+
+  .lightbox-close {
+    position: absolute;
+    top: 20px; right: 24px;
+    background: none;
+    border: none;
+    color: rgba(255,255,255,0.6);
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+
+  .lightbox-close:hover { color: var(--gold); }
+
+  .lightbox-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(201,168,76,0.15);
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.25s;
+  }
+
+  .lightbox-nav:hover { background: rgba(201,168,76,0.35); }
+  .lightbox-prev { left: 16px; }
+  .lightbox-next { right: 16px; }
+
+  .lightbox-counter {
+    margin-top: 16px;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    color: rgba(255,255,255,0.35);
+  }
+
+  /* ── CTA SECTION ── */
+  .cta-section {
+    padding: 100px 40px;
+    background: var(--white);
+    text-align: center;
+    position: relative;
+  }
+
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 50%;
+    transform: translateX(-50%);
+    width: 1px;
+    height: 60px;
+    background: linear-gradient(to bottom, transparent, var(--gold));
+    opacity: 0.5;
+  }
+
+  .cta-section .section-title { margin-bottom: 14px; }
+  .cta-section .section-desc { margin-bottom: 40px; }
+
+  .cta-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--gold);
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 16px 36px;
+    border-radius: 2px;
+    transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+  }
+
+  .btn-primary:hover {
+    background: var(--gold-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(201,168,76,0.3);
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold-dark);
+    text-decoration: none;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 16px 36px;
+    border-radius: 2px;
+    transition: all 0.25s;
+  }
+
+  .btn-secondary:hover {
+    background: var(--gold);
+    color: #fff;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--dark);
+    padding: 48px 40px 32px;
+    text-align: center;
+    border-top: 1px solid rgba(201,168,76,0.15);
+  }
+
+  .footer-logo {
+    height: 50px;
+    object-fit: contain;
+    margin: 0 auto 24px;
+    filter: brightness(1.1);
+  }
+
+  .footer-gold-line {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 0 auto 24px;
+    opacity: 0.5;
+  }
+
+  .footer-text {
+    font-size: 0.75rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.35);
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+  }
+
+  /* ── FLOATING WHATSAPP ── */
+  .fab-wa {
+    position: fixed;
+    bottom: 28px;
+    right: 24px;
+    z-index: 90;
+    width: 56px;
+    height: 56px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.5rem;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    text-decoration: none;
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+
+  .fab-wa:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 28px rgba(37,211,102,0.5);
+  }
+
+  /* ── MOBILE ── */
+  @media (max-width: 768px) {
+    header { padding: 12px 20px; }
+    .header-logo { height: 34px; }
+    .header-cta { font-size: 0.72rem; padding: 8px 16px; }
+
+    .hero-content { padding: 0 24px 80px; }
+    .hero-title { font-size: 2.2rem; }
+    .hero-stats { gap: 18px; }
+    .hero-stat-val { font-size: 1.5rem; }
+    .hero-divider { height: 28px; }
+    .hero-scroll { right: 20px; }
+
+    .highlights { padding: 56px 20px; }
+    .highlights-grid { grid-template-columns: repeat(3, 1fr); }
+    .highlight-card { border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 24px 14px; }
+    .highlight-val { font-size: 1.6rem; }
+
+    .gallery-section { padding: 56px 0; }
+    .gallery-section .section-header { padding: 0 24px; }
+
+    .gallery-main {
+      grid-template-columns: 1fr;
+      grid-template-rows: auto;
+      gap: 3px;
+    }
+
+    .gallery-main .gimg:first-child {
+      grid-row: span 1;
+      height: 260px;
+    }
+
+    .gallery-main .gimg { height: 200px; }
+    .gallery-strip { grid-template-columns: repeat(2, 1fr); gap: 3px; }
+    .gallery-strip .gimg { height: 160px; }
+
+    .drone-section { padding: 60px 24px; }
+
+    .ambientes { padding: 60px 24px; }
+    .ambientes-grid { grid-template-columns: 1fr; }
+    .ambiente-block { border-right: none; }
+    .ambiente-block:last-child { border-bottom: none; }
+
+    .infra { padding: 60px 24px; }
+    .infra-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .infra-item { padding: 12px 14px; }
+
+    .diferenciais { padding: 60px 24px; }
+    .diferenciais-list { grid-template-columns: 1fr; gap: 20px; }
+
+    .cta-section { padding: 72px 24px; }
+    .cta-buttons { flex-direction: column; align-items: center; }
+    .btn-primary, .btn-secondary { width: 100%; max-width: 320px; justify-content: center; }
+
+    footer { padding: 40px 24px 28px; }
+
+    .lightbox-nav { display: none; }
+    .section-title { font-size: 1.9rem; }
+  }
+
+  @media (max-width: 480px) {
+    .highlights-grid { grid-template-columns: repeat(2, 1fr); }
+    .infra-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="mainHeader">
+  <div style="background:rgba(255,255,255,0.7);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:4px 8px;border-radius:3px;display:flex;align-items:center;">
+    <img class="header-logo" src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780520101/MG_PRIME_sem_fundo_m3qvoa.png" alt="MG Prime Imobiliária" loading="eager">
+  </div>
+  <a href="#contato" class="header-cta">
+    <i class="fa-brands fa-whatsapp"></i> Agendar Visita
+  </a>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-slides" id="heroSlides">
+    <div class="hero-slide active" style="background-image:url('https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519642/WhatsApp_Image_2026-06-02_at_16.47.49_hhohfr.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519644/WhatsApp_Image_2026-06-02_at_16.47.50_2_t9xqig.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519629/WhatsApp_Image_2026-06-02_at_16.47.55_ghz5wv.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519630/WhatsApp_Image_2026-06-02_at_16.47.54_5_vmqp6t.jpg')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <i class="fa-solid fa-star" style="font-size:0.6rem;"></i>
+      Alto Padrão &nbsp;|&nbsp; Condomínio Fechado &nbsp;|&nbsp; Mobiliada
+    </div>
+    <h1 class="hero-title">
+      Sofisticação &<br><em>Conforto Absoluto</em>
+    </h1>
+    <p class="hero-sub">Ingleses do Rio Vermelho — Florianópolis, SC</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="hero-stat-val">391<span style="font-size:1.1rem;">m²</span></span>
+        <span class="hero-stat-label">Área Construída</span>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-val">4</span>
+        <span class="hero-stat-label">Suítes</span>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-val">5</span>
+        <span class="hero-stat-label">Banheiros</span>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-val">2</span>
+        <span class="hero-stat-label">Vagas</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <i class="fa-solid fa-chevron-down"></i>
+    <span>Explorar</span>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- HIGHLIGHTS -->
+<section class="highlights">
+  <div class="section-header">
+    <span class="section-tag">Visão Geral</span>
+    <h2 class="section-title">Uma Casa <em>Completa</em></h2>
+    <p class="section-desc">Imóvel novo, com escritura pública, totalmente mobiliado e equipado, pronto para morar.</p>
+  </div>
+  <div class="highlights-grid">
+    <div class="highlight-card">
+      <div class="highlight-icon"><i class="fa-solid fa-expand"></i></div>
+      <div class="highlight-val">391<small style="font-size:1rem">m²</small></div>
+      <div class="highlight-label">Área Construída</div>
+    </div>
+    <div class="highlight-card">
+      <div class="highlight-icon"><i class="fa-solid fa-vector-square"></i></div>
+      <div class="highlight-val">459<small style="font-size:1rem">m²</small></div>
+      <div class="highlight-label">Terreno</div>
+    </div>
+    <div class="highlight-card">
+      <div class="highlight-icon"><i class="fa-solid fa-door-closed"></i></div>
+      <div class="highlight-val">4</div>
+      <div class="highlight-label">Suítes</div>
+    </div>
+    <div class="highlight-card">
+      <div class="highlight-icon"><i class="fa-solid fa-bath"></i></div>
+      <div class="highlight-val">5</div>
+      <div class="highlight-label">Banheiros</div>
+    </div>
+    <div class="highlight-card">
+      <div class="highlight-icon"><i class="fa-solid fa-car"></i></div>
+      <div class="highlight-val">2</div>
+      <div class="highlight-label">Vagas</div>
+    </div>
+    <div class="highlight-card">
+      <div class="highlight-icon"><i class="fa-solid fa-couch"></i></div>
+      <div class="highlight-val" style="font-size:1.3rem;line-height:1.3">100%</div>
+      <div class="highlight-label">Mobiliada</div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- GALLERY -->
+<section class="gallery-section" id="galeria">
+  <div class="section-header">
+    <span class="section-tag">Galeria</span>
+    <h2 class="section-title">Cada Detalhe <em>Pensado</em></h2>
+    <p class="section-desc">Ambientes modernos com integração perfeita e acabamentos de primeira linha.</p>
+  </div>
+
+  <div class="gallery-main">
+    <div class="gimg" data-index="0">
+      <img src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519644/WhatsApp_Image_2026-06-02_at_16.47.50_2_t9xqig.jpg" alt="Living integrado" loading="lazy">
+    </div>
+    <div class="gimg" data-index="1">
+      <img src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519644/WhatsApp_Image_2026-06-02_at_16.47.51_2_ictrzg.jpg" alt="Sala de estar" loading="lazy">
+    </div>
+    <div class="gimg" data-index="2">
+      <img src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519642/WhatsApp_Image_2026-06-02_at_16.47.50_d8hulu.jpg" alt="Sala de jantar" loading="lazy">
+    </div>
+  </div>
+
+  <div class="gallery-strip">
+    <div class="gimg" data-index="3">
+      <img src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519644/WhatsApp_Image_2026-06-02_at_16.47.50_3_qox4fp.jpg" alt="Cozinha" loading="lazy">
+    </div>
+    <div class="gimg" data-index="4">
+      <img src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519642/WhatsApp_Image_2026-06-02_at_16.47.50_4_ftilqq.jpg" alt="Suíte" loading="lazy">
+    </div>
+    <div class="gimg" data-index="5">
+      <img src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519641/WhatsApp_Image_2026-06-02_at_16.47.50_1_vbpabb.jpg" alt="Área gourmet" loading="lazy">
+    </div>
+    <div class="gimg" data-index="6">
+      <img src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519639/WhatsApp_Image_2026-06-02_at_16.47.51_1_obhcwl.jpg" alt="Piscina" loading="lazy">
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:32px;">
+    <button class="gallery-more-btn" id="galleryToggle">
+      <i class="fa-solid fa-images" style="margin-right:8px;"></i> Ver Todas as Fotos (39)
+    </button>
+  </div>
+
+  <!-- GALERIA COMPLETA -->
+  <div class="full-gallery" id="fullGallery">
+    <div class="full-gallery-grid" id="fullGalleryGrid"></div>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- DRONE VIDEO -->
+<section class="drone-section" id="drone">
+  <div class="drone-bg-pattern"></div>
+  <div class="section-header" style="position:relative;z-index:1;">
+    <span class="section-tag">Vista Aérea</span>
+    <h2 class="section-title" style="color:#fff;">O Condomínio <em style="color:var(--gold-light)">de Cima</em></h2>
+    <p class="section-desc">Filmagem exclusiva com drone revelando a localização privilegiada e toda a infraestrutura do empreendimento.</p>
+  </div>
+
+  <div class="drone-video-wrap" style="position:relative;z-index:1;">
+    <!-- 
+      ════════════════════════════════════════════════
+      QUANDO TIVER O LINK DO VÍDEO:
+      
+      OPÇÃO 1 — Cloudinary (upload direto):
+      Substitua o div.drone-placeholder por:
+      <video autoplay muted loop playsinline style="width:100%;aspect-ratio:16/9;display:block;">
+        <source src="SEU_LINK_CLOUDINARY.mp4" type="video/mp4">
+      </video>
+
+      OPÇÃO 2 — YouTube:
+      <iframe style="width:100%;aspect-ratio:16/9;border:none;display:block;"
+        src="https://www.youtube.com/embed/SEU_VIDEO_ID?autoplay=1&mute=1&loop=1&playlist=SEU_VIDEO_ID"
+        allowfullscreen></iframe>
+      ════════════════════════════════════════════════
+    -->
+    <div class="drone-placeholder" id="dronePlaceholder">
+      <i class="fa-solid fa-circle-play"></i>
+      <p>Filmagem com Drone</p>
+      <p style="font-size:0.65rem;opacity:0.5;letter-spacing:0.1em;">Vídeo em breve disponível</p>
+    </div>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- AMBIENTES -->
+<section class="ambientes" id="ambientes">
+  <div class="section-header">
+    <span class="section-tag">Planta</span>
+    <h2 class="section-title">Ambientes <em>Generosos</em></h2>
+    <p class="section-desc">Dois pavimentos com distribuição inteligente dos espaços, integração natural e fluxo perfeito.</p>
+  </div>
+
+  <div class="ambientes-grid">
+    <div class="ambiente-block">
+      <div class="ambiente-title"><i class="fa-solid fa-layer-group"></i> Pavimento Térreo</div>
+      <ul class="ambiente-list">
+        <li>Living integrado</li>
+        <li>Sala de estar</li>
+        <li>Sala de jantar</li>
+        <li>Cozinha equipada</li>
+        <li>Sala de TV</li>
+        <li>Lavabo</li>
+        <li>Área gourmet com churrasqueira</li>
+        <li>Lavanderia</li>
+        <li>Depósito</li>
+      </ul>
+    </div>
+    <div class="ambiente-block">
+      <div class="ambiente-title"><i class="fa-solid fa-stairs"></i> Pavimento Superior</div>
+      <ul class="ambiente-list">
+        <li>03 suítes amplas</li>
+        <li>01 Suíte master com closet</li>
+        <li>Todas as suítes com ar condicionado</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FOTOS INTERNAS INTERMEDIÁRIAS -->
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--off-white);">
+  <div class="gimg" data-index="10" style="height:220px;">
+    <img src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519640/WhatsApp_Image_2026-06-02_at_16.47.51_ugjxtj.jpg" alt="Interior" loading="lazy">
+  </div>
+  <div class="gimg" data-index="11" style="height:220px;">
+    <img src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519638/WhatsApp_Image_2026-06-02_at_16.47.51_4_supzvm.jpg" alt="Interior" loading="lazy">
+  </div>
+  <div class="gimg" data-index="12" style="height:220px;">
+    <img src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519638/WhatsApp_Image_2026-06-02_at_16.47.51_3_m4qknq.jpg" alt="Interior" loading="lazy">
+  </div>
+</div>
+
+<div class="gold-line"></div>
+
+<!-- INFRAESTRUTURA DO CONDOMÍNIO -->
+<section class="infra" id="infraestrutura">
+  <div class="section-header">
+    <span class="section-tag">Condomínio</span>
+    <h2 class="section-title">Infraestrutura <em>Completa</em></h2>
+    <p class="section-desc">Um dos melhores condomínios fechados da região, com tudo para um estilo de vida de excelência.</p>
+  </div>
+  <div class="infra-grid">
+    <div class="infra-item"><i class="fa-solid fa-shield-halved"></i><span>Portaria 24 horas</span></div>
+    <div class="infra-item"><i class="fa-solid fa-gate"></i><span>Portão eletrônico</span></div>
+    <div class="infra-item"><i class="fa-solid fa-phone-flip"></i><span>Interfone</span></div>
+    <div class="infra-item"><i class="fa-solid fa-camera"></i><span>Monitoramento</span></div>
+    <div class="infra-item"><i class="fa-solid fa-person-swimming"></i><span>Piscina adulto e infantil</span></div>
+    <div class="infra-item"><i class="fa-solid fa-champagne-glasses"></i><span>Salão de festas</span></div>
+    <div class="infra-item"><i class="fa-solid fa-fire-burner"></i><span>Churrasqueira coletiva</span></div>
+    <div class="infra-item"><i class="fa-solid fa-futbol"></i><span>Quadra poliesportiva</span></div>
+    <div class="infra-item"><i class="fa-solid fa-baseball-bat-ball"></i><span>Quadra de tênis</span></div>
+    <div class="infra-item"><i class="fa-solid fa-child-reaching"></i><span>Playground</span></div>
+    <div class="infra-item"><i class="fa-solid fa-dumbbell"></i><span>Academia / Fitness</span></div>
+    <div class="infra-item"><i class="fa-solid fa-leaf"></i><span>Jardim</span></div>
+    <div class="infra-item"><i class="fa-solid fa-square-parking"></i><span>Estacionamento visitantes</span></div>
+  </div>
+</section>
+
+<div class="gold-line"></div>
+
+<!-- DIFERENCIAIS TÉCNICOS -->
+<section class="diferenciais" id="diferenciais">
+  <div class="section-header">
+    <span class="section-tag">Acabamento</span>
+    <h2 class="section-title">Diferenciais <em>Exclusivos</em></h2>
+    <p class="section-desc">Tecnologia e qualidade construtiva que fazem desta casa um investimento para toda a vida.</p>
+  </div>
+  <div class="diferenciais-list">
+    <div class="diferencial-item">
+      <div class="diferencial-icon"><i class="fa-solid fa-solar-panel"></i></div>
+      <div class="diferencial-text">
+        <strong>Energia Solar</strong>
+        <p>Placas solares para aquecimento do boiler e para parte elétrica da casa.</p>
+      </div>
+    </div>
+    <div class="diferencial-item">
+      <div class="diferencial-icon"><i class="fa-solid fa-droplet"></i></div>
+      <div class="diferencial-text">
+        <strong>Captação de Água da Chuva</strong>
+        <p>Sistema completo de reaproveitamento hídrico integrado à propriedade.</p>
+      </div>
+    </div>
+    <div class="diferencial-item">
+      <div class="diferencial-icon"><i class="fa-solid fa-wind"></i></div>
+      <div class="diferencial-text">
+        <strong>Piscina com Ozônio</strong>
+        <p>Sistema de filtragem por ozônio com bomba de sucção selada e deck em porcelanato.</p>
+      </div>
+    </div>
+    <div class="diferencial-item">
+      <div class="diferencial-icon"><i class="fa-solid fa-shield-check"></i></div>
+      <div class="diferencial-text">
+        <strong>Sistema de Segurança</strong>
+        <p>Instalação completa de segurança eletrônica integrada ao condomínio.</p>
+      </div>
+    </div>
+    <div class="diferencial-item">
+      <div class="diferencial-icon"><i class="fa-solid fa-gem"></i></div>
+      <div class="diferencial-text">
+        <strong>Porcelanato 1,20 × 1,20m</strong>
+        <p>Acabamento de alto padrão em todos os ambientes, transmitindo elegância e amplitude.</p>
+      </div>
+    </div>
+    <div class="diferencial-item">
+      <div class="diferencial-icon"><i class="fa-solid fa-faucet"></i></div>
+      <div class="diferencial-text">
+        <strong>Metais Docol / DECA</strong>
+        <p>Todas as torneiras, registros e duchas em marcas premium de referência nacional.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOTO DESTAQUE EXTRA -->
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;">
+  <div class="gimg" data-index="20" style="height:300px;">
+    <img src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519629/WhatsApp_Image_2026-06-02_at_16.47.55_ghz5wv.jpg" alt="Área externa" loading="lazy">
+  </div>
+  <div class="gimg" data-index="21" style="height:300px;">
+    <img src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519629/WhatsApp_Image_2026-06-02_at_16.47.55_3_dioxsm.jpg" alt="Piscina" loading="lazy">
+  </div>
+</div>
+
+<div class="gold-line"></div>
+
+<!-- CTA -->
+<section class="cta-section" id="contato">
+  <span class="section-tag">Contato</span>
+  <h2 class="section-title">Pronto para <em>Conhecer</em>?</h2>
+  <p class="section-desc">
+    Entre em contato com nossa equipe agora mesmo e agende sua visita exclusiva a este imóvel excepcional.
+  </p>
+  <div class="cta-buttons">
+    <a href="https://wa.me/5548999999999?text=Olá,%20tenho%20interesse%20na%20casa%20em%20Ingleses%20do%20Rio%20Vermelho.%20Gostaria%20de%20agendar%20uma%20visita." class="btn-primary" target="_blank" rel="noopener">
+      <i class="fa-brands fa-whatsapp"></i> Falar pelo WhatsApp
+    </a>
+    <a href="tel:+5548999999999" class="btn-secondary">
+      <i class="fa-solid fa-phone"></i> Ligar Agora
+    </a>
+  </div>
+  <p style="margin-top:28px;font-size:0.72rem;color:var(--gray-light);letter-spacing:0.08em;">
+    MG Prime Imobiliária &nbsp;·&nbsp; Florianópolis, SC
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <img class="footer-logo" src="https://res.cloudinary.com/dtdomrtyp/image/upload/v1780520101/MG_PRIME_sem_fundo_m3qvoa.png" alt="MG Prime">
+  <div class="footer-gold-line"></div>
+  <p class="footer-text">
+    Casa de Alto Padrão &nbsp;·&nbsp; Ingleses do Rio Vermelho &nbsp;·&nbsp; Florianópolis, SC<br>
+    4 Suítes &nbsp;·&nbsp; 391m² &nbsp;·&nbsp; Condomínio Fechado &nbsp;·&nbsp; Totalmente Mobiliada<br><br>
+    &copy; 2026 MG Prime Imobiliária. Todos os direitos reservados.
+  </p>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/5548999999999?text=Olá,%20tenho%20interesse%20na%20casa%20em%20Ingleses%20do%20Rio%20Vermelho." class="fab-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fa-solid fa-chevron-left"></i></button>
+  <img id="lightboxImg" src="" alt="">
+  <button class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fa-solid fa-chevron-right"></i></button>
+  <div class="lightbox-counter" id="lightboxCounter"></div>
+</div>
+
+<script>
+  // ── All photos array ──
+  const allPhotos = [
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519644/WhatsApp_Image_2026-06-02_at_16.47.50_2_t9xqig.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519644/WhatsApp_Image_2026-06-02_at_16.47.51_2_ictrzg.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519642/WhatsApp_Image_2026-06-02_at_16.47.50_d8hulu.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519644/WhatsApp_Image_2026-06-02_at_16.47.50_3_qox4fp.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519642/WhatsApp_Image_2026-06-02_at_16.47.50_4_ftilqq.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519641/WhatsApp_Image_2026-06-02_at_16.47.50_1_vbpabb.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519639/WhatsApp_Image_2026-06-02_at_16.47.51_1_obhcwl.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519640/WhatsApp_Image_2026-06-02_at_16.47.51_ugjxtj.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519638/WhatsApp_Image_2026-06-02_at_16.47.51_4_supzvm.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519638/WhatsApp_Image_2026-06-02_at_16.47.51_3_m4qknq.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519636/WhatsApp_Image_2026-06-02_at_16.47.52_4_nq2ryt.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519637/WhatsApp_Image_2026-06-02_at_16.47.51_5_xjsltn.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519637/WhatsApp_Image_2026-06-02_at_16.47.52_fkezaf.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519636/WhatsApp_Image_2026-06-02_at_16.47.52_2_ydkr13.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519634/WhatsApp_Image_2026-06-02_at_16.47.53_ovoyyt.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519634/WhatsApp_Image_2026-06-02_at_16.47.53_1_uhsj79.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519633/WhatsApp_Image_2026-06-02_at_16.47.53_4_wnvsgd.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519632/WhatsApp_Image_2026-06-02_at_16.47.54_2_awnypr.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519634/WhatsApp_Image_2026-06-02_at_16.47.53_2_svauyd.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519633/WhatsApp_Image_2026-06-02_at_16.47.54_uvpimq.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519633/WhatsApp_Image_2026-06-02_at_16.47.53_3_mv2he5.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519631/WhatsApp_Image_2026-06-02_at_16.47.54_1_rmi2ox.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519631/WhatsApp_Image_2026-06-02_at_16.47.54_4_jmosml.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519631/WhatsApp_Image_2026-06-02_at_16.47.54_3_y1lly1.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519630/WhatsApp_Image_2026-06-02_at_16.47.54_5_vmqp6t.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519630/WhatsApp_Image_2026-06-02_at_16.47.55_2_bat5nv.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519630/WhatsApp_Image_2026-06-02_at_16.47.55_1_rmavgd.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519629/WhatsApp_Image_2026-06-02_at_16.47.55_ghz5wv.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519629/WhatsApp_Image_2026-06-02_at_16.47.55_3_dioxsm.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519629/WhatsApp_Image_2026-06-02_at_16.47.55_4_iyundq.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519629/WhatsApp_Image_2026-06-02_at_16.47.55_5_lf0ovb.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519628/WhatsApp_Image_2026-06-02_at_16.47.56_1_cwz2fj.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519628/WhatsApp_Image_2026-06-02_at_16.47.56_peiiik.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519627/WhatsApp_Image_2026-06-02_at_16.47.58_3_cet9ct.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519627/WhatsApp_Image_2026-06-02_at_16.47.57_wr5vfs.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519627/WhatsApp_Image_2026-06-02_at_16.47.57_1_nvmbsk.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519642/WhatsApp_Image_2026-06-02_at_16.47.49_hhohfr.jpg",
+    "https://res.cloudinary.com/dtdomrtyp/image/upload/v1780519621/WhatsApp_Image_2026-06-02_at_16.48.01_1_svztmg.jpg"
+  ];
+
+  // ── Header scroll ──
+  const header = document.getElementById('mainHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 60);
+  }, { passive: true });
+
+  // ── Hero slideshow ──
+  const slides = document.querySelectorAll('.hero-slide');
+  let cur = 0;
+  setInterval(() => {
+    slides[cur].classList.remove('active');
+    cur = (cur + 1) % slides.length;
+    slides[cur].classList.add('active');
+  }, 4500);
+
+  // ── Gallery toggle ──
+  const galleryToggle = document.getElementById('galleryToggle');
+  const fullGallery = document.getElementById('fullGallery');
+  const fullGalleryGrid = document.getElementById('fullGalleryGrid');
+  let galleryBuilt = false;
+
+  galleryToggle.addEventListener('click', () => {
+    const isOpen = fullGallery.classList.toggle('open');
+    if (isOpen && !galleryBuilt) {
+      allPhotos.forEach((src, i) => {
+        const div = document.createElement('div');
+        div.className = 'gimg';
+        div.dataset.index = i;
+        div.style.height = '220px';
+        const img = document.createElement('img');
+        img.src = src;
+        img.alt = 'Foto ' + (i + 1);
+        img.loading = 'lazy';
+        div.appendChild(img);
+        div.addEventListener('click', () => openLightbox(i));
+        fullGalleryGrid.appendChild(div);
+      });
+      galleryBuilt = true;
+    }
+    galleryToggle.innerHTML = isOpen
+      ? '<i class="fa-solid fa-chevron-up" style="margin-right:8px;"></i> Ocultar Fotos'
+      : '<i class="fa-solid fa-images" style="margin-right:8px;"></i> Ver Todas as Fotos (39)';
+  });
+
+  // ── Lightbox ──
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCounter = document.getElementById('lightboxCounter');
+  let lightboxIndex = 0;
+
+  function openLightbox(i) {
+    lightboxIndex = i;
+    lightboxImg.src = allPhotos[i];
+    lightboxCounter.textContent = (i + 1) + ' / ' + allPhotos.length;
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+
+  document.getElementById('lightboxPrev').addEventListener('click', () => {
+    lightboxIndex = (lightboxIndex - 1 + allPhotos.length) % allPhotos.length;
+    lightboxImg.src = allPhotos[lightboxIndex];
+    lightboxCounter.textContent = (lightboxIndex + 1) + ' / ' + allPhotos.length;
+  });
+
+  document.getElementById('lightboxNext').addEventListener('click', () => {
+    lightboxIndex = (lightboxIndex + 1) % allPhotos.length;
+    lightboxImg.src = allPhotos[lightboxIndex];
+    lightboxCounter.textContent = (lightboxIndex + 1) + ' / ' + allPhotos.length;
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') document.getElementById('lightboxPrev').click();
+    if (e.key === 'ArrowRight') document.getElementById('lightboxNext').click();
+  });
+
+  // ── Click on inline gallery images ──
+  document.querySelectorAll('.gimg[data-index]').forEach(el => {
+    el.addEventListener('click', () => openLightbox(parseInt(el.dataset.index)));
+  });
+
+  // ── Touch swipe lightbox ──
+  let touchStartX = 0;
+  lightbox.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
+  lightbox.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(dx) > 50) {
+      if (dx < 0) document.getElementById('lightboxNext').click();
+      else document.getElementById('lightboxPrev').click();
+    }
+  });
+</script>
+</body>
+</html>
